@@ -1,0 +1,138 @@
+[
+  {
+    "bookId": 1,
+    "bookName": "The Alchemist",
+    "author": "Paulo Coelho",
+    "image": "https://covers.openlibrary.org/b/isbn/9780062315007-L.jpg",
+    "review": "A thoughtful story about following your dreams and learning to recognize the opportunities hidden in everyday life. Its simple storytelling carries a memorable message about purpose and self-discovery.",
+    "totalPages": 208,
+    "rating": 4.7,
+    "category": "Fiction",
+    "tags": [
+      "Adventure",
+      "Philosophical",
+      "Inspirational"
+    ],
+    "publisher": "HarperOne",
+    "yearOfPublishing": 1988
+  },
+  {
+    "bookId": 2,
+    "bookName": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "image": "https://covers.openlibrary.org/b/isbn/9780061120084-L.jpg",
+    "review": "Through the eyes of a child, this novel explores justice, empathy, and prejudice in a small Southern town. Its characters and moral questions remain powerful long after the final page.",
+    "totalPages": 336,
+    "rating": 4.8,
+    "category": "Classic",
+    "tags": [
+      "Justice",
+      "Coming-of-Age",
+      "Social Issues"
+    ],
+    "publisher": "Harper Perennial Modern Classics",
+    "yearOfPublishing": 1960
+  },
+  {
+    "bookId": 3,
+    "bookName": "1984",
+    "author": "George Orwell",
+    "image": "https://covers.openlibrary.org/b/isbn/9780451524935-L.jpg",
+    "review": "A chilling dystopian novel about surveillance, propaganda, and the abuse of political power. Orwell's imagined society encourages readers to think carefully about truth, language, and personal freedom.",
+    "totalPages": 328,
+    "rating": 4.6,
+    "category": "Dystopian",
+    "tags": [
+      "Political",
+      "Dystopian",
+      "Science Fiction"
+    ],
+    "publisher": "Signet Classics",
+    "yearOfPublishing": 1949
+  },
+  {
+    "bookId": 4,
+    "bookName": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "image": "https://covers.openlibrary.org/b/isbn/9780547928227-L.jpg",
+    "review": "Bilbo Baggins is drawn into an unexpected journey filled with dwarves, dragons, riddles, and danger. The warm humor and imaginative world make this a rewarding fantasy adventure.",
+    "totalPages": 310,
+    "rating": 4.8,
+    "category": "Fantasy",
+    "tags": [
+      "Adventure",
+      "Fantasy",
+      "Magic"
+    ],
+    "publisher": "Mariner Books",
+    "yearOfPublishing": 1937
+  },
+  {
+    "bookId": 5,
+    "bookName": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "image": "https://covers.openlibrary.org/b/isbn/9780141439518-L.jpg",
+    "review": "Elizabeth Bennet navigates family expectations, first impressions, and matters of the heart. Austen's sharp wit makes this classic romance an engaging study of relationships and social class.",
+    "totalPages": 432,
+    "rating": 4.7,
+    "category": "Romance",
+    "tags": [
+      "Classic",
+      "Romance",
+      "Social Commentary"
+    ],
+    "publisher": "Penguin Classics",
+    "yearOfPublishing": 1813
+  },
+  {
+    "bookId": 6,
+    "bookName": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "image": "https://covers.openlibrary.org/b/isbn/9780743273565-L.jpg",
+    "review": "Set amid the glamour of the Jazz Age, this novel follows Jay Gatsby and his pursuit of an idealized past. Its elegant prose examines wealth, longing, and the gap between dreams and reality.",
+    "totalPages": 180,
+    "rating": 4.4,
+    "category": "Classic",
+    "tags": [
+      "American Literature",
+      "Tragedy",
+      "Romance"
+    ],
+    "publisher": "Scribner",
+    "yearOfPublishing": 1925
+  },
+  {
+    "bookId": 7,
+    "bookName": "The Book Thief",
+    "author": "Markus Zusak",
+    "image": "https://covers.openlibrary.org/b/isbn/9780375842207-L.jpg",
+    "review": "Narrated by Death, this moving story follows a young girl in Nazi Germany who finds comfort and courage through books. It is a memorable exploration of kindness, loss, and the power of words.",
+    "totalPages": 584,
+    "rating": 4.7,
+    "category": "Historical Fiction",
+    "tags": [
+      "World War II",
+      "Coming-of-Age",
+      "Emotional"
+    ],
+    "publisher": "Alfred A. Knopf",
+    "yearOfPublishing": 2005
+  },
+  {
+    "bookId": 8,
+    "bookName": "The Silent Patient",
+    "author": "Alex Michaelides",
+    "image": "https://covers.openlibrary.org/b/isbn/9781250301697-L.jpg",
+    "review": "A psychological thriller about a woman who stops speaking after a shocking act of violence and the therapist determined to understand her silence. Its carefully paced mystery builds toward a startling reveal.",
+    "totalPages": 336,
+    "rating": 4.2,
+    "category": "Thriller",
+    "tags": [
+      "Suspense",
+      "Psychological",
+      "Mystery"
+    ],
+    "publisher": "Celadon Books",
+    "yearOfPublishing": 2019
+  }
+]

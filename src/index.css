@@ -1,0 +1,51 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+  font-family: "Work Sans", sans-serif;
+}
+
+
+.title{
+    font-family: "Playfair Display", serif;
+}
+
+
+@theme {
+        --color-clifford: #da373d;
+        --color-nav-list: rgba(19, 19, 19, 0.8);
+        --color-brand: rgba(35, 190, 10, 1);
+        --color-sky: rgba(89, 198, 210, 1);
+        --color-bannerTitle: rgba(19, 19, 19, 1);
+        --color-bannerBg: rgba(19, 19, 19, 0.05);
+        --color-bookBg: rgba(243, 243, 243, 1);
+        --color-tagBg: rgba(35, 190, 10, 0.05);
+        --color-borderStock: rgba(19, 19, 19, 0.15);
+        --color-reviewText: rgba(19, 19, 19, 0.7);
+        --color-whishBtn: rgba(19, 19, 19, 0.5);
+        --color-page: rgba(19, 19, 19, 0.6);
+        --color-categoryText: rgba(50, 142, 255, 1);
+        --color-categoryBg: rgba(50, 142, 255, 0.15);
+        --color-ratingText: rgba(255, 172, 51, 1);
+        --color-ratingBg: rgba(255, 172, 51, 0.15);
+        --color-filterBg: rgba(19, 19, 19, 0.05);
+      }
+
+    
+li .active{
+    background-color: transparent;
+    color: rgba(35, 190, 10, 1);
+    border: 1px solid rgba(35, 190, 10, 1);
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+
+li > a:focus {
+    color:rgba(35, 190, 10, 1);
+    background: transparent;
+}
+
