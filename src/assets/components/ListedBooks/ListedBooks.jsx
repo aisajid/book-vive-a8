@@ -59,7 +59,7 @@ const ListedBooks = () => {
 
 
     return (
-        <div className="container mx-auto">
+        <div className="max-w-7xl mx-auto">
             <div className="bg-bannerBg py-9 rounded-2xl mb-8 text-center" >
                 <h3 className="text-3xl font-bold text-bannerTitle title">Book</h3></div>
             <div className="flex justify-center mb-20">
@@ -75,10 +75,11 @@ const ListedBooks = () => {
             </div>
 
             {/* name of each tab group should be unique */}
-            <div className="tabs tabs-lift">
+            <div className="px-2 mx-auto">
+                <div className="tabs tabs-lift">
                 <input type="radio" name="my_tabs_3" className="tab rounded-t-lg text-lg font-semibold" aria-label="Read Books" defaultChecked />
                 <div className="tab-content bg-base-100 border-base-300 rounded-lg p-6">
-                    <div className="grid grid-cols-1 gap-6">
+                    <div className="grid grid-cols-1 gap-6 container mx-auto">
                         {
                             displayReadBook.map(book => <DisplayListedBook key={book.bookId} book={book}></DisplayListedBook>)
                         }
@@ -87,13 +88,14 @@ const ListedBooks = () => {
 
                 <input type="radio" name="my_tabs_3" className="tab rounded-t-lg text-lg font-semibold" aria-label="Wishlist Books" />
                 <div className="tab-content bg-base-100 border-base-300 rounded-lg p-6">
-                    <div className="grid grid-cols-1 gap-6">
+                    <div className="grid grid-cols-1 gap-6 container mx-auto">
                         {
                             displayWishBook.map(book => <DisplayListedBook key={book.bookId} book={book}></DisplayListedBook>)
                         }
                     </div>
                 </div>
 
+            </div>
             </div>
 
         </div>

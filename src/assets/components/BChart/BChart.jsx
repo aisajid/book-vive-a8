@@ -82,7 +82,8 @@ const CustomLabel = (props) => {
 const BChart = ({ data = [] }) => {
 
     return (
-        <div style={{ width: "100%", height: 400 }}>
+        <div className="max-w-7xl  mx-auto">
+            <div className="pr-12" style={{ width: "100%", height: 400 }}>
 
             <ResponsiveContainer width="100%" height="100%">
 
@@ -124,6 +125,7 @@ const BChart = ({ data = [] }) => {
 
             </ResponsiveContainer>
 
+        </div>
         </div>
     );
 };

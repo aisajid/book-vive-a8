@@ -29,7 +29,7 @@ const {bookId, bookName, image, rating, tags, author, category, yearOfPublishing
                     <li className="list-none flex items-center text-page gap-1"><BsPeople className="text-lg"></BsPeople> <span>Publisher: {publisher}</span></li>
                     <li className="list-none flex items-center text-page gap-1"><MdOutlineInsertPageBreak className="text-lg"></MdOutlineInsertPageBreak> <span>Pages: {totalPages}</span></li>
                 </div>
-                <div className="flex items-center pt-4 border-t-2 border-borderStock gap-3 w">
+                <div className="flex items-center pt-4 border-t-2 border-borderStock gap-3 flex-wrap justify-center md:justify-start">
                    <p className="rounded-4xl px-5 py-2 text-base bg-categoryBg text-categoryText">Category: {category}</p>
                    <p className="rounded-4xl px-5 py-2 text-base bg-ratingBg text-ratingText">Rating: {rating}</p>
                    
