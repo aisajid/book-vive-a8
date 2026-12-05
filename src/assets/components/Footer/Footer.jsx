@@ -1,7 +1,7 @@
 
 const Footer = () => {
     return (
-        <div className="bg-base-300 max-w-7xl mx-auto mt-20">
+        <div className="bg-base-300 w-full max-w-7xl mx-auto mt-20">
         <footer className="footer footer-horizontal footer-center text-base-content rounded p-10 mb-0">
   <nav className="grid grid-flow-col gap-4">
     <a className="link link-hover">About us</a>

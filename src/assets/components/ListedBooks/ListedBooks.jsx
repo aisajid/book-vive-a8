@@ -78,8 +78,8 @@ const ListedBooks = () => {
             <div className="px-2 mx-auto">
                 <div className="tabs tabs-lift">
                 <input type="radio" name="my_tabs_3" className="tab rounded-t-lg text-lg font-semibold" aria-label="Read Books" defaultChecked />
-                <div className="tab-content bg-base-100 border-base-300 rounded-lg p-6">
-                    <div className="grid grid-cols-1 gap-6 container mx-auto">
+                <div className="tab-content bg-base-100 border-base-300 rounded-lg p-2 md:p-6">
+                    <div className="grid grid-cols-1 gap-6 mx-auto">
                         {
                             displayReadBook.map(book => <DisplayListedBook key={book.bookId} book={book}></DisplayListedBook>)
                         }
@@ -87,8 +87,8 @@ const ListedBooks = () => {
                 </div>
 
                 <input type="radio" name="my_tabs_3" className="tab rounded-t-lg text-lg font-semibold" aria-label="Wishlist Books" />
-                <div className="tab-content bg-base-100 border-base-300 rounded-lg p-6">
-                    <div className="grid grid-cols-1 gap-6 container mx-auto">
+                <div className="tab-content bg-base-100 border-base-300 rounded-lg p-2 md:p-6">
+                    <div className="grid grid-cols-1 gap-6 mx-auto">
                         {
                             displayWishBook.map(book => <DisplayListedBook key={book.bookId} book={book}></DisplayListedBook>)
                         }

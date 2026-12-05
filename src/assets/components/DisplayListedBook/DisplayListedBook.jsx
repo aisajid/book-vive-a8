@@ -25,7 +25,7 @@ const {bookId, bookName, image, rating, tags, author, category, yearOfPublishing
                     }
                     <li className="text-nav-list font-bold list-none py-1 flex items-center gap-1 flex-nowrap"><CiLocationOn className="text-xl"></CiLocationOn> <span>Year of Publishing: </span> <span>{yearOfPublishing}</span> </li>
                 </div>
-                <div className="flex gap-4">
+                <div className="flex justify-between md:justify-start md:gap-6">
                     <li className="list-none flex items-center text-page gap-1"><BsPeople className="text-lg"></BsPeople> <span>Publisher: {publisher}</span></li>
                     <li className="list-none flex items-center text-page gap-1"><MdOutlineInsertPageBreak className="text-lg"></MdOutlineInsertPageBreak> <span>Pages: {totalPages}</span></li>
                 </div>
